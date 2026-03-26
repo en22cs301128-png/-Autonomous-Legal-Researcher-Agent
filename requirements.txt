@@ -1,0 +1,6 @@
+crewai
+langchain
+langchain-community
+duckduckgo-search
+streamlit
+openai
